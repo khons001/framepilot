@@ -7,8 +7,8 @@
 1. 克隆仓库并进入目录
 
 ```bash
-git clone https://github.com/khons001/asset-qc-workbench.git
-cd asset-qc-workbench
+git clone https://github.com/khons001/framepilot.git
+cd framepilot
 ```
 
 2. 安装依赖
@@ -75,7 +75,7 @@ kill 进程ID
 ## 目录
 
 ```text
-asset-qc-workbench/
+framepilot/
   public/
   src/
   data/

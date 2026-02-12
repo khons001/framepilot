@@ -4,7 +4,7 @@
 FramePilot 是一个把“飞书素材导入、AI 生图、工作流处理、AI 质检、结果回写”打通的一体化工作台。
 
 ## GitHub 地址
-- https://github.com/khons001/asset-qc-workbench
+- https://github.com/khons001/framepilot
 
 ## 短介绍（可放卡片）
 FramePilot 面向零代码团队，连接飞书、Liblib 与 OpenAI。你可以从飞书批量导入素材，或在工作台直接调用即梦/Flux 生图，再执行工作流处理与质检，最后一键回写飞书，形成完整闭环。
@@ -36,8 +36,8 @@ FramePilot 面向零代码团队，连接飞书、Liblib 与 OpenAI。你可以�
 1. 安装依赖
 
 ```bash
-git clone https://github.com/khons001/asset-qc-workbench.git
-cd asset-qc-workbench
+git clone https://github.com/khons001/framepilot.git
+cd framepilot
 npm install
 ```
 
@@ -66,8 +66,8 @@ kill 进程ID
 - 第一步：打开终端进入项目目录
 
 ```bash
-git clone https://github.com/khons001/asset-qc-workbench.git
-cd asset-qc-workbench
+git clone https://github.com/khons001/framepilot.git
+cd framepilot
 ```
 
 - 第二步：安装依赖并启动
