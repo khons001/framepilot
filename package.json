@@ -1,0 +1,13 @@
+{
+  "name": "framepilot-workbench",
+  "version": "1.0.0",
+  "description": "FramePilot · 飞书素材处理与质检",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["feishu", "liblib", "openai", "qc", "workbench"],
+  "author": "",
+  "license": "MIT"
+}
