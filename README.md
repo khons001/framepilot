@@ -7,7 +7,7 @@
 1. 克隆仓库并进入目录
 
 ```bash
-git clone https://github.com/xiongzhihao/asset-qc-workbench.git
+git clone https://github.com/khons001/asset-qc-workbench.git
 cd asset-qc-workbench
 ```
 
